@@ -1,34 +1,31 @@
-import { useState } from "react";
-import Button from "./components/Button";
-import Input from "./components/Input";
+import React from 'react'
+import Home from './pages/Home'
+import LogIn from './pages/LogIn'
+import Cart from './pages/Cart'
+import Register from './pages/Register'
+import NotFound from './pages/NotFound'
+import Prouducts from './pages/Prouduct'
+import { Route, Routes } from 'react-router-dom';
+import NavBar from './components/NavBar'
+
 
 function App() {
-  const [name, setName] = useState("");
-
-  const onClickEvent = () => {
-    console.log("Button clicked!");
-  };
-
-  const onChangeInput = (event) => {
-    setName(event.target.value);
-    console.log("Input changed:", event.target.value);
-  };
+  
 
   return (
-    <>
-      <Button type="button" onClick={onClickEvent}>
-        <p>Click here</p>
-      </Button>
-
-      <Input
-        type="text"
-        value={name}
-        placeholder="name"
-        id="name"
-        onChange={onChangeInput}
-      />
-    </>
-  );
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+     <NavBar/>
+    <Routes>
+      <Route path="/" element={<Home />} />
+     <Route path="/login" element={<LogIn />} />
+      <Route path="/cart" element={<Cart />} />
+     <Route path="/prouducts" element={<Prouducts />} />
+      <Route path="/register" element={<Register />} />
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+    
+    </div>
+  )
 }
 
 export default App;
