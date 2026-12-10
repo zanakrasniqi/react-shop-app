@@ -6,6 +6,7 @@ import Register from './pages/Register'
 import NotFound from './pages/NotFound'
 import Prouducts from './pages/Prouduct'
 import { Route, Routes } from 'react-router-dom';
+import NavBar from './components/NavBar'
 
 
 function App() {
@@ -13,7 +14,7 @@ function App() {
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
-     <h1>NavBar</h1>
+     <NavBar/>
     <Routes>
       <Route path="/" element={<Home />} />
      <Route path="/login" element={<LogIn />} />
