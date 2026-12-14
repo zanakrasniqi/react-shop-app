@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": "WVNMV7Bx_Lo"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "MIw9xFCjfzg"
+    },
+    {
+      "name": "Zana Krasniqi",
+      "email": "krasniqizana3@gmail.com",
+      "password": "1234",
+      "id": "CiRqnPgAt9w"
+    },
+    {
+      "name": "Zana Krasniqi",
+      "email": "krasniqizana3@gmail.com",
+      "password": "1234",
+      "id": "GnSOoTdqd-Q"
+    },
+    {
+      "name": "Zana Krasniqi",
+      "email": "krasniqizana3@gmail.com",
+      "password": "1234",
+      "id": "RK2W9iLyZjU"
+    },
+    {
+      "name": "Zana Krasniqi",
+      "email": "krasniqizana3@gmail.com",
+      "password": "1234",
+      "id": "Mer3gaPkax8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

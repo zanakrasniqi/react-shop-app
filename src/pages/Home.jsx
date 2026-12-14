@@ -10,7 +10,7 @@ function Home() {
       <h1 className="mt-3 max-w-2xl text-4xl font-bold">
        This is my shop
       </h1>
-      <Link to="/prouducts" className="mt-8 inline-flex w-fit bg-blue-600 px-5 py-3 text-sm font-medium text-white hover:bg-blue-700">
+      <Link to="/prouducts" className="mt-8 inline-flex w-fit rounded-lg bg-slate-900 px-5 py-2 text-sm font-medium text-white ">
         View Products
       </Link>
     </main>
