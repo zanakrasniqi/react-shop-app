@@ -1,13 +1,12 @@
 import React from 'react'
 import { Link, NavLink } from 'react-router-dom'
 
-function NavBar() {
+function NavBar({ currentUser, handleLogout }) {
     const links = [
     {label: "Home", to: "/"},
     {label: "Prouducts", to: "/prouducts"},
     {label: "Cart", to: "/cart"},
-    {label: "Login", to: "/login"},
-    {label: "Register", to: "/register"},
+   
   ]
   return (
     <header className="border-b border-slate-200 bg-white ">
@@ -26,7 +25,37 @@ function NavBar() {
                     </NavLink>
                     </li>
                 ))}
+                {
+                    currentUser ? (
+                        <>
+                        <li>
+                            {currentUser.email}
+                        </li>
+                        <li>
+                            <button onClick={handleLogout} className='rounded-lg bg-red-500 text-white hover:bg-red-600 px-2 py-2'>Logout</button>
+                        </li>
+                        </>
+                    ):(
+                        <>
+                        <li>
+                            <NavLink
+                                to="/login"
+                            >
+                                Log In
+                            </NavLink>
+                        </li>
+                        <li>
+                            <NavLink to="/register" >
+                                Register
+                            </NavLink>
+                        </li>
+                     
+                        </>
+                    )
+                }
+            
             </ul>
+          
         </nav>
         </header>
   )

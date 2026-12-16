@@ -32,6 +32,12 @@
       "email": "krasniqizana3@gmail.com",
       "password": "1234",
       "id": "Mer3gaPkax8"
+    },
+    {
+      "name": "Zana Krasniqi",
+      "email": "krasniqizana3@gmail.com",
+      "password": "123456",
+      "id": "GwOks_Pn8bs"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

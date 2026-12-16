@@ -1,12 +1,22 @@
 import React, { useState } from 'react'
 import Input from '../components/Input'
 import Button from '../components/Button';
+import { useEffect } from 'react';
 
-function Register() {
+import { useNavigate } from 'react-router-dom';
+
+function Register({ currentUser }) {
+    const navigate = useNavigate();
     const [name, setName] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [confirmPassword, setConfirmPassword] = useState('');
+    useEffect(() => {
+        if(currentUser) {
+            navigate('/prouducts');
+        }
+    }, [currentUser, navigate]);
+    
     const createAccount = (e) => {
         e.preventDefault();
         fetch(`http://localhost:3001/users?email=${email}`)
@@ -29,8 +39,16 @@ function Register() {
                         'Content-Type': 'application/json'
                     },
                     body: JSON.stringify(newUser)
-                });
-            })
+                })
+                .then((response) => {
+                    return response.json();
+                })
+                .then((data) => {
+                    navigate('/login');
+                })
+            }).catch((error) => {
+                console.error('Error:', error);
+            });
         }
   return (
     <main className='flex flex-1 items-center justify-center py-4 px-16'>
